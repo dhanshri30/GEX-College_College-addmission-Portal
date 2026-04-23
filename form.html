@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form | GEX College</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-section-head {
+            background: rgba(30, 41, 59, 0.03);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 30px 0 20px;
+            border-left: 4px solid var(--primary);
+            font-weight: 700;
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">GEX College</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admission.html">Admission Info</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="form.html">Application Form</a></li>
+                    <li class="nav-item"><a class="nav-link" href="eligibility.html">Eligibility</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="fade-in">Apply for Admission</h1>
+            <p class="fade-in">Please fill out the form carefully to avoid any errors in your application.</p>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <div class="form-container">
+            <form action="payment.html">
+                
+                <!-- Section 1: Personal Info -->
+                <div class="form-section-head">Student Personal Details</div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" placeholder="as per 10th marksheet" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Date of Birth</label>
+                        <input type="date" class="form-control" required>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Email ID</label>
+                        <input type="email" class="form-control" placeholder="example@email.com" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Mobile Number</label>
+                        <input type="tel" class="form-control" pattern="[0-9]{10}" placeholder="10-digit number" required>
+                    </div>
+                </div>
+
+                <!-- Section 2: Educational Qualification -->
+                <div class="form-section-head">Educational Qualification</div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Highest Qualification</label>
+                        <select class="form-select" required>
+                            <option value="">-- Choose Category --</option>
+                            <option>12th Standard / HSC</option>
+                            <option>Undergraduate Degree</option>
+                            <option>Postgraduate Degree</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Last Institution Name</label>
+                        <input type="text" class="form-control" placeholder="School/College name" required>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">Year of Passing</label>
+                        <input type="number" class="form-control" placeholder="YYYY" min="2010" max="2026" required>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">Aggregate Marks (%)</label>
+                        <input type="number" step="0.01" class="form-control" placeholder="0.00" required>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">Board / University</label>
+                        <input type="text" class="form-control" placeholder="e.g. CBSE, ICSE" required>
+                    </div>
+                </div>
+
+                <!-- Section 3: Document Upload -->
+                <div class="form-section-head">Document Upload (Max 2MB per file)</div>
+                <div class="mb-3">
+                    <label class="form-label">Passport Size Photo (JPG/PNG)</label>
+                    <input type="file" class="form-control" accept="image/*" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Signature Scan (JPG/PNG)</label>
+                    <input type="file" class="form-control" accept="image/*" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Previous Qualification Marksheet (PDF)</label>
+                    <input type="file" class="form-control" accept=".pdf" required>
+                </div>
+
+                <!-- Section 4: Fees & Payment -->
+                <div class="form-section-head">Application Fee Payment</div>
+                <div class="p-3 bg-light border rounded mb-4">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-bold">Total Amount:</span>
+                        <span class="h4 mb-0 text-primary fw-bold">₹ 1,10,000.00</span>
+                    </div>
+                    <small class="text-muted">Non-refundable application processing fee.</small>
+                </div>
+                
+                <div class="mb-4">
+                    <label class="form-label d-block">Select Payment Option</label>
+                    <div class="d-flex gap-3">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="pay" id="p1" checked>
+                            <label class="form-check-label" for="p1">Credit/Debit Card</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="pay" id="p2">
+                            <label class="form-check-label" for="p2">UPI / Net Banking</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 py-3 mt-3">Proceed to Payment & Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content text-center">
+            <p>&copy; 2026 Global Excellence College | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
